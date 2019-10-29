@@ -1,0 +1,3 @@
+- **Agency**: A domain representing all the data and user accounts for a particular customer.  Users (except SUPERs) are part of a single agency and should not see or be aware of other agencies.
+- **AGENT**: A user account associated with an agency.  May or may not be the original owner/creator of the agency, may or may not have privileges to administer the agency.
+- **SUPER**: A user account that can see and administer agencies.  These accounts belong to the SaaS provider and are used for development, troubleshooting, and customer support.
